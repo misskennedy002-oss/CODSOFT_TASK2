@@ -1,0 +1,207 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #111318;
+    color: #f5f5f5;
+
+    font-family: Arial, sans-serif;
+}
+
+.game-container {
+    width: 90%;
+    max-width: 420px;
+
+    text-align: center;
+    padding: 30px;
+
+    background: #1c1f27;
+    border-radius: 16px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #999;
+    margin-bottom: 28px;
+}
+
+/* Symbol Selection */
+
+.symbol-section {
+    margin-bottom: 25px;
+}
+
+.symbol-section h3 {
+    font-size: 15px;
+    margin-bottom: 12px;
+    color: #ccc;
+}
+
+.symbol-options {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.symbol-btn {
+    width: 65px;
+    height: 50px;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    background: #292e39;
+    color: #aaa;
+
+    border: 2px solid transparent;
+    border-radius: 8px;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.symbol-btn[data-symbol="X"].active {
+    color: #70a0ff;
+    border-color: #70a0ff;
+    background: #252f45;
+}
+
+.symbol-btn[data-symbol="O"].active {
+    color: #f0b45a;
+    border-color: #f0b45a;
+    background: #403426;
+}
+
+.symbol-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Difficulty */
+
+.settings {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+select {
+    background: #292e39;
+    color: white;
+
+    border: 1px solid #444;
+    padding: 9px 14px;
+
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* Game Information */
+
+.game-info {
+    margin-bottom: 20px;
+}
+
+.game-info h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.game-info p {
+    color: #999;
+    font-size: 14px;
+}
+
+/* Game Board */
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 9px;
+    margin-bottom: 25px;
+}
+
+.cell {
+    aspect-ratio: 1;
+
+    background: #292e39;
+    border: none;
+    border-radius: 10px;
+
+    font-size: 48px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.cell:hover:enabled {
+    background: #383f4e;
+}
+
+.cell:disabled {
+    cursor: not-allowed;
+}
+
+/* Restart Button */
+
+.restart-btn {
+    width: 100%;
+    padding: 13px;
+
+    background: #4f7cff;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.restart-btn:hover:enabled {
+    background: #3865e6;
+}
+
+.restart-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Accessibility */
+
+button:focus-visible,
+select:focus-visible {
+    outline: 2px solid #80a5ff;
+    outline-offset: 3px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 400px) {
+
+    .game-container {
+        padding: 20px;
+    }
+
+    .cell {
+        font-size: 38px;
+    }
+
+}

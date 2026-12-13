@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Tic Tac Toe AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <header>
+            <h1>Tic Tac Toe</h1>
+            <p>Challenge the computer</p>
+        </header>
+
+
+        <!-- Symbol Selection -->
+
+        <section class="symbol-section">
+
+            <h3>Choose your symbol</h3>
+
+            <div class="symbol-options">
+
+                <button
+                    type="button"
+                    class="symbol-btn active"
+                    data-symbol="X"
+                    aria-pressed="true">
+
+                    X
+
+                </button>
+
+                <button
+                    type="button"
+                    class="symbol-btn"
+                    data-symbol="O"
+                    aria-pressed="false">
+
+                    O
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Difficulty Selection -->
+
+        <section class="settings">
+
+            <label for="difficulty">Difficulty</label>
+
+            <select id="difficulty">
+
+                <option value="easy">Easy</option>
+
+                <option value="medium" selected>
+                    Medium
+                </option>
+
+                <option value="hard">Hard</option>
+
+            </select>
+
+        </section>
+
+
+        <!-- Game Information -->
+
+        <section class="game-info">
+
+            <h2 id="status">Your turn (X)</h2>
+
+            <p id="symbol-info">
+                You: X | Computer: O
+            </p>
+
+        </section>
+
+
+        <!-- Game Board -->
+
+        <section class="board" id="board">
+
+            <button class="cell" data-index="0"
+                    aria-label="Cell 1"></button>
+
+            <button class="cell" data-index="1"
+                    aria-label="Cell 2"></button>
+
+            <button class="cell" data-index="2"
+                    aria-label="Cell 3"></button>
+
+            <button class="cell" data-index="3"
+                    aria-label="Cell 4"></button>
+
+            <button class="cell" data-index="4"
+                    aria-label="Cell 5"></button>
+
+            <button class="cell" data-index="5"
+                    aria-label="Cell 6"></button>
+
+            <button class="cell" data-index="6"
+                    aria-label="Cell 7"></button>
+
+            <button class="cell" data-index="7"
+                    aria-label="Cell 8"></button>
+
+            <button class="cell" data-index="8"
+                    aria-label="Cell 9"></button>
+
+        </section>
+
+
+        <!-- Restart Button -->
+
+        <button id="restart" class="restart-btn">
+            New Game
+        </button>
+
+    </main>
+
+
+    <script src="{{ url_for('static', filename='js/script.js') }}">
+    </script>
+
+</body>
+</html>
